@@ -1,1 +1,17 @@
 practica git
+
+ramas
+master
+    rama principal, deployed -> publicado
+
+staging
+    como sandbox pero depurado, previo a publicar en master
+
+sandbox
+    probar nuevas features y ver conflictos
+
+testing
+    pruebas
+
+developement
+    desarrollo
