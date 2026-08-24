@@ -13,5 +13,5 @@ sandbox
 testing
     pruebas
 
-developement
+develope
     desarrollo
